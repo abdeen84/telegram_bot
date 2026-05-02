@@ -2,7 +2,7 @@
 """
 3BDEEN Telegram Bot v3 - محسّن مع blacklist
 """
-
+import os
 import re
 import logging
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
@@ -11,7 +11,7 @@ from telegram.ext import (
     CallbackQueryHandler, ContextTypes, filters
 )
 
-BOT_TOKEN = "8627842696:AAGBimoLzf6kBCz98K9zP-XjN1Ut1ypmupY"
+BOT_TOKEN = os.getenv("8627842696:AAGBimoLzf6kBCz98K9zP-XjN1Ut1ypmupY")
 logging.basicConfig(format='%(asctime)s - %(levelname)s - %(message)s', level=logging.INFO)
 
 
